@@ -1,0 +1,1 @@
+https://github.com/DavidAnson/vscode-markdownlint.wiki.git
